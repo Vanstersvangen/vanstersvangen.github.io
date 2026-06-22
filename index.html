@@ -1,1 +1,102 @@
-<h1>Vänstersvängen</h1>
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vänstersvängen - Under konstruktion</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #ffffff;
+            --accent-color: #ff4757;
+            --card-bg: #1e1e1e;
+            --hover-bg: #2e2e2e;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .status {
+            color: #888;
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-card {
+            background-color: var(--card-bg);
+            color: var(--text-color);
+            text-decoration: none;
+            padding: 18px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.2s, background-color 0.2s;
+            border: 1px solid #333;
+        }
+
+        .link-card:hover {
+            background-color: var(--hover-bg);
+            transform: translateY(-2px);
+            border-color: var(--accent-color);
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Vänstersvängen</h1>
+        <div class="status">Sidan är under konstruktion</div>
+
+        <div class="links-container">
+            <a href="https://suno.com/@vanstersvangen" target="_blank" rel="noopener noreferrer" class="link-card">
+                🎵 Lyssna på Suno (AI-låtar)
+            </a>
+            <a href="https://www.instagram.com/vanstersvangen/" target="_blank" rel="noopener noreferrer" class="link-card">
+                📸 Följ på Instagram
+            </a>
+            <a href="https://facebook.com/vanstersvangen/" target="_blank" rel="noopener noreferrer" class="link-card">
+                👥 Häng med på Facebook
+            </a>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Vänstersvängen
+        </div>
+    </div>
+
+</body>
+</html>
